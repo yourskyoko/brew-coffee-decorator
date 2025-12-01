@@ -1,1 +1,1 @@
-# brew-coffee-decorator
+# decorator
